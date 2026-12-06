@@ -1,0 +1,6 @@
+{
+  "name": "TrustLens — Digital Scam & Phishing Analyzer",
+  "description": "AI-powered scam detection and risk assessment workbench for analyzing suspicious messages, phishing emails, fraudulent websites, fake offers, and social-engineering screenshots with actionable safety guidance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
